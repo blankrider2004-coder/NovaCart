@@ -1,4 +1,5 @@
-node_modules/
-dist/
 .env
+*.mov
+*.mp4
 .DS_Store
+node_modules/
