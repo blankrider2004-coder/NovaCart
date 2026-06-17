@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "6943b8941b0b89ddbfe36619"
+  },
+  "id": "TXN-1765875528532",
+  "userEmail": "gagan@gmail.com",
+  "items": [
+    {
+      "cartId": {
+        "$numberLong": "1765875527284"
+      },
+      "userEmail": "gagan@gmail.com",
+      "name": "Smart Watch",
+      "price": 199.99
+    }
+  ],
+  "total": 199.99,
+  "date": "2025-12-16T08:58:48.532Z"
+},
+{
+  "_id": {
+    "$oid": "6943b8941b0b89ddbfe3661a"
+  },
+  "id": "TXN-1765924247353",
+  "userEmail": "kovidh@gmail.com",
+  "items": [
+    {
+      "cartId": {
+        "$numberLong": "1765921696148"
+      },
+      "userEmail": "kovidh@gmail.com",
+      "name": "Wireless Headphones",
+      "price": 129.99
+    }
+  ],
+  "total": 129.99,
+  "date": "2025-12-16T22:30:47.353Z"
+}]

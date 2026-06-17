@@ -1,0 +1,300 @@
+[{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365f9"
+  },
+  "id": 1,
+  "name": "Wireless Headphones",
+  "description": "High quality noise cancelling headphones.\nProvides immersive sound experience with long battery life.\nComfortable ear cushions designed for extended listening sessions.",
+  "price": 129.99,
+  "image": "https://target.scene7.com/is/image/Target/GUEST_d5f1b26d-c961-4a56-93d9-2c461e6040e5?wid=1200&hei=1200&qlt=80"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365fa"
+  },
+  "id": 2,
+  "name": "Smart Watch",
+  "description": "Track fitness and notifications on the go.\nFeatures heart rate monitoring and sleep tracking.\nWater-resistant design suitable for daily wear.",
+  "price": 199.99,
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365fb"
+  },
+  "id": 3,
+  "name": "Laptop Backpack",
+  "description": "Waterproof backpack with laptop compartment.\nMultiple pockets for organized storage.\nErgonomic straps ensure comfort during travel.",
+  "price": 79.99,
+  "image": "https://nordace.com/wp-content/uploads/2024/02/ND1120-10-1.jpg"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365fc"
+  },
+  "id": 4,
+  "name": "Bluetooth Speaker",
+  "description": "Portable speaker with deep bass.\nCompact design ideal for indoor and outdoor use.\nSupports wireless connectivity with multiple devices.",
+  "price": 59.99,
+  "image": "https://i01.hsncdn.com/is/image/HomeShoppingNetwork/rocs1200/gemini-gplt-360-360-portable-bluetooth-speaker-w-led-pa-d-20251119150317247~21272461w.jpg"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365fd"
+  },
+  "id": 5,
+  "name": "Men's Shirt",
+  "description": "Traditional navy classic and timeless styles rooted in historical periods.\nSoft breathable fabric ensures all-day comfort.\nPerfect for casual and semi-formal occasions.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365fe"
+  },
+  "id": 6,
+  "name": "Men's Formal Pant",
+  "description": "Formal pant for elegant and professional places. Made of linen.\nTailored fit provides a sharp professional look.\nDurable material ideal for office wear.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe365ff"
+  },
+  "id": 7,
+  "name": "Men's Traditional Wear",
+  "description": "New traditional design, also known as modern traditional by Parklees.\nIntricate patterns inspired by heritage fashion.\nIdeal for festivals and special occasions.",
+  "price": 59.99,
+  "image": "https://palkhifashion.com/cdn/shop/collections/3.jpg?v=1745519368&width=3000"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36600"
+  },
+  "id": 8,
+  "name": "Men's Sports Wear",
+  "description": "Polyester casual, sporty pant for men.\nLightweight fabric enhances mobility.\nSuitable for workouts and casual wear.",
+  "price": 59.99,
+  "image": "https://cdn.mall.adeptmind.ai/https%253A%252F%252Fslimages.macysassets.com%252Fis%252Fimage%252FMCY%252Fproducts%252F3%252Foptimized%252F28637723_fpx.tif%253Fwid%253D1200%2526fmt%253Djpeg%2526qlt%253D100_medium.webp"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36601"
+  },
+  "id": 9,
+  "name": "Men's Cotton Shirt",
+  "description": "A lightweight cotton shirt designed for comfort and everyday use.\nBreathable fabric keeps you cool.\nEasy to style with jeans or trousers.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36602"
+  },
+  "id": 10,
+  "name": "Men's Trouser",
+  "description": "Lightweight, comfortable trousers designed for athletic activities.\nFlexible material allows ease of movement.\nModern slim-fit design.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36603"
+  },
+  "id": 11,
+  "name": "Women's Casual Pants",
+  "description": "Black high-waisted dress pants referred to as formal trousers or slacks.\nElegant silhouette suitable for work wear.\nStretchable fabric ensures comfort.",
+  "price": 59.99,
+  "image": "https://m.media-amazon.com/images/I/51zDec7N8LL._AC_UY1000_.jpg"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36604"
+  },
+  "id": 12,
+  "name": "Women's Beige Pants",
+  "description": "Fashionable outfit consisting of wide-leg beige pants.\nHigh-waisted design enhances fit.\nPerfect for casual and office outfits.",
+  "price": 59.99,
+  "image": "https://m.media-amazon.com/images/I/51u4CQ6AbdL._AC_UY1000_.jpg"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36605"
+  },
+  "id": 13,
+  "name": "Women's Trouser",
+  "description": "Olive green pleated wide-leg trousers.\nModern cut adds a stylish edge.\nComfortable fabric for long wear.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36606"
+  },
+  "id": 14,
+  "name": "Women's Casual Shirt",
+  "description": "Light blue chambray button-up shirt.\nSoft denim texture for relaxed comfort.\nPairs well with jeans and skirts.",
+  "price": 59.99,
+  "image": "https://m.media-amazon.com/images/I/71MooOTYSSL._AC_UY350_.jpg"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36607"
+  },
+  "id": 15,
+  "name": "Women's Cute Pink Shirt",
+  "description": "Light pink shirt with tie-neck detail.\nElegant and feminine design.\nGreat for office or brunch wear.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36608"
+  },
+  "id": 16,
+  "name": "Women's Shirt",
+  "description": "Black button-down shirt with abstract print.\nBold design adds a modern touch.\nComfortable fit for everyday styling.",
+  "price": 59.99,
+  "image": "https://images.unsplash.com/photo-1603252109360-909baaf261c7"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36609"
+  },
+  "id": 17,
+  "name": "Noise Cancelling Earbuds",
+  "description": "Compact earbuds with active noise cancellation.\nCrystal-clear sound quality.\nPortable charging case included.",
+  "price": 69.99,
+  "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660a"
+  },
+  "id": 18,
+  "name": "Gaming Mouse",
+  "description": "High precision gaming mouse.\nAdjustable DPI settings.\nErgonomic design for long gaming sessions.",
+  "price": 49.99,
+  "image": "https://exceldisc.com/_next/image?url=https%3A%2F%2Fapiv2.exceldisc.com%2Fmedia%2F79191%2Fconversions%2Flogitech-g502-x-plus-gaming-wireless-mouse-preview.jpg&w=3840&q=75"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660b"
+  },
+  "id": 19,
+  "name": "Mechanical Keyboard",
+  "description": "RGB mechanical keyboard with tactile switches.\nDurable aluminum frame.\nIdeal for gaming and productivity.",
+  "price": 89.99,
+  "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660c"
+  },
+  "id": 20,
+  "name": "Desk Lamp",
+  "description": "LED desk lamp with adjustable brightness.\nEye-care lighting technology.\nModern minimalist design.",
+  "price": 39.99,
+  "image": "https://www.lepower-tec.com/cdn/shop/files/Lepower-tec-gooseneck-desk-lamp-black.jpg?v=1730795005&width=2048"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660d"
+  },
+  "id": 21,
+  "name": "Chocolate Croissant",
+  "description": "Flaky butter croissant filled with rich chocolate.\nBaked fresh daily for maximum freshness.\nPerfect for breakfast or an evening snack.",
+  "price": 3.99,
+  "image": "https://images.unsplash.com/photo-1548940740-204726a19be3"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660e"
+  },
+  "id": 22,
+  "name": "Classic Blueberry Muffin",
+  "description": "Soft muffin loaded with juicy blueberries.\nLightly sweetened with a golden crust.\nIdeal with coffee or tea.",
+  "price": 2.99,
+  "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe3660f"
+  },
+  "id": 23,
+  "name": "Sourdough Bread Loaf",
+  "description": "Artisan sourdough bread with a crispy crust.\nNaturally fermented for enhanced flavor.\nGreat for sandwiches or toast.",
+  "price": 5.49,
+  "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36610"
+  },
+  "id": 24,
+  "name": "Chocolate Chip Cookies",
+  "description": "Soft-baked cookies with melted chocolate chips.\nMade using premium cocoa chocolate.\nA family favorite dessert treat.",
+  "price": 4.49,
+  "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36611"
+  },
+  "id": 25,
+  "name": "Strawberry Cheesecake Slice",
+  "description": "Creamy cheesecake topped with fresh strawberries.\nButtery biscuit base adds perfect crunch.\nBest served chilled.",
+  "price": 6.99,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbYlQ0Hv8foHWYvF3McpATarOqWr6cp6R6Yw&s"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36612"
+  },
+  "id": 26,
+  "name": "Cinnamon Rolls",
+  "description": "Soft rolls swirled with cinnamon sugar.\nTopped with smooth vanilla glaze.\nServed warm for best taste.",
+  "price": 5.99,
+  "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36613"
+  },
+  "id": 27,
+  "name": "Fresh Baguette",
+  "description": "Traditional French baguette with crisp crust.\nSoft and airy interior.\nPerfect for soups and sandwiches.",
+  "price": 3.49,
+  "image": "https://images.getbento.com/accounts/2a9801c410ad54d61bf287bf23e32841/media/images/889370O6A5073.jpg?w=1800&fit=max&auto=compress,format&cs=origin&h=1800"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36614"
+  },
+  "id": 28,
+  "name": "Vanilla Cupcakes",
+  "description": "Moist vanilla cupcakes with creamy frosting.\nDecorated for a delightful presentation.\nPerfect for celebrations and parties.",
+  "price": 4.99,
+  "image": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36615"
+  },
+  "id": 29,
+  "name": "Banana Bread",
+  "description": "Moist banana bread made with ripe bananas.\nLightly sweet with a soft crumb.\nGreat for breakfast or dessert.",
+  "price": 4.99,
+  "image": "https://images.unsplash.com/photo-1603052875302-d376b7c0638a"
+},
+{
+  "_id": {
+    "$oid": "6943b87a1b0b89ddbfe36616"
+  },
+  "id": 30,
+  "name": "Glazed Donuts",
+  "description": "Classic donuts coated with sweet sugar glaze.\nLight, fluffy texture inside.\nA timeless bakery favorite.",
+  "price": 3.99,
+  "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b"
+}]

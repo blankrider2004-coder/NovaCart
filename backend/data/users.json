@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1766051363601,
+    "name": "gagan",
+    "email": "gagan@gmail.com",
+    "password": "gaan",
+    "role": "user"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f2"
+    },
+    "id": {
+      "$numberLong": "1765870442853"
+    },
+    "name": "gagan",
+    "email": "gagan@gmail.com",
+    "password": "gagan"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f3"
+    },
+    "id": {
+      "$numberLong": "1765875585909"
+    },
+    "name": "gagan",
+    "email": "gagan2@gmail.com",
+    "password": "gagan"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f4"
+    },
+    "id": {
+      "$numberLong": "1765920903685"
+    },
+    "name": "gagan",
+    "email": "gagan4@gmail.com",
+    "password": "gagan"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f5"
+    },
+    "id": {
+      "$numberLong": "1765921262810"
+    },
+    "name": "gagan4",
+    "email": "gagan3@gmail.com",
+    "password": "gagan"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f6"
+    },
+    "id": {
+      "$numberLong": "1765921640997"
+    },
+    "name": "kovidh",
+    "email": "kovidh@gmail.com",
+    "password": "kovidh"
+  },
+  {
+    "_id": {
+      "$oid": "6943b8551b0b89ddbfe365f7"
+    },
+    "id": {
+      "$numberLong": "1766039858538"
+    },
+    "name": "gagan2",
+    "email": "gagan22@gmail.com",
+    "password": "gagan",
+    "role": "admin"
+  },
+  {
+    "id": 1766069198318,
+    "email": "gv@gmail.com",
+    "name": "gv",
+    "password": "gagan",
+    "role": "user"
+  }
+]

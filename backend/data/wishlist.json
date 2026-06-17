@@ -1,0 +1,12 @@
+[
+  {
+    "wishlistId": 1766063850604,
+    "userEmail": "kovidh@gmail.com",
+    "id": {
+      "$oid": "6943b87a1b0b89ddbfe365f9"
+    },
+    "name": "Wireless Headphones",
+    "price": 129.99,
+    "image": "https://target.scene7.com/is/image/Target/GUEST_d5f1b26d-c961-4a56-93d9-2c461e6040e5?wid=1200&hei=1200&qlt=80"
+  }
+]

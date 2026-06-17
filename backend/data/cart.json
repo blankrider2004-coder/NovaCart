@@ -1,0 +1,30 @@
+[
+  {
+    "_id": {
+      "$oid": "6943b8a51b0b89ddbfe3661d"
+    },
+    "cartId": {
+      "$numberLong": "1765875711769"
+    },
+    "userEmail": "gagan2@gmail.com",
+    "name": "Smart Watch",
+    "price": 199.99
+  },
+  {
+    "_id": {
+      "$oid": "6943b8a51b0b89ddbfe3661e"
+    },
+    "cartId": {
+      "$numberLong": "1765925648110"
+    },
+    "userEmail": "kovidh@gmail.com",
+    "name": "Bluetooth Speaker",
+    "price": 59.99
+  },
+  {
+    "cartId": 1766062452800,
+    "userEmail": "gagan@gmail.com",
+    "name": "Wireless Headphones",
+    "price": 129.99
+  }
+]
